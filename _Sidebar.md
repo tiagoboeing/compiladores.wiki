@@ -1,3 +1,5 @@
 1. [Trabalho final - Especificação dos tokens da linguagem 2019.1](Trabalho-1---Especificação-dos-tokens-da-linguagem-2019.1)
-2. [Trabalho final - Parte 1 - Interface](Trabalho---parte-1---Interface)
-3. [Trabalho final - Parte 2 - Implementação do analisador léxico](Parte-2---Implementação-do-analisador-léxico)
+2. [Parte 1 - Interface](Trabalho---parte-1---Interface)
+3. [Parte 2 - Implementação do analisador léxico](Parte-2---Implementação-do-analisador-léxico)
+4. [Parte 3 - preparando gramática para analisador sintático]()
+5. [Parte 3 - Implementação do analisador sintático](Trabalho-final---parte-3---Implementação-do-analisador-sintático)
