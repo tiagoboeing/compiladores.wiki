@@ -4,7 +4,7 @@
 4. [Parte 3 - preparando gramática para o analisador sintático](Parte-3---Preparação-da-linguagem-2019.1-para-implementação-do-analisador-sintático)
 5. [Parte 3 - Implementação do analisador sintático](Trabalho-final---parte-3---Implementação-do-analisador-sintático)
 6. [Retorno avaliação (interface + léxico + sintático)](Retorno-avaliação-prévia-(interface---léxico---sintático))
-7. [Esquema de tradução](Esquema-de-tradução---versão-1)
+7. [Esquema de tradução - versão 1](Esquema-de-tradução---versão-1)
 
 ## Materiais de apoio
 - [Esquemas de tradução](Esquemas-de-tradução)
