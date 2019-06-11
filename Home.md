@@ -6,4 +6,4 @@
 6. [Retorno avaliação (interface + léxico + sintático)](Retorno-avaliação-prévia-(interface---léxico---sintático))
 
 ## Materiais de apoio
-- 
+- [Esquemas de tradução](Esquemas-de-tradução)
