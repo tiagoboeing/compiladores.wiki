@@ -2,5 +2,4 @@
 
 -----
 
-![1](https://i.snag.gy/IuxOpE.jpg)
-![2](https://i.snag.gy/zjiAG5.jpg)
+# [PDF](https://drive.google.com/file/d/1mEknZAVn_7GPC1gS6VL_3bqzUmkBV56m/view?usp=sharing)
