@@ -1,3 +1,1 @@
-![1](https://i.snag.gy/Ltfk9R.jpg)
-![2](https://i.snag.gy/Jb6SQ7.jpg)
-![3](https://i.snag.gy/eQrmK0.jpg)
+# [PDF](https://drive.google.com/file/d/1mGowwqGPQE264hLYyHHx6gFfabgxi_Z5/view)
