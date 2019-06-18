@@ -5,6 +5,7 @@
 5. [Parte 3 - Implementação do analisador sintático](Trabalho-final---parte-3---Implementação-do-analisador-sintático)
 6. [Retorno avaliação (interface + léxico + sintático)](Retorno-avaliação-prévia-(interface---léxico---sintático))
 7. [Esquema de tradução - versão 1](https://drive.google.com/file/d/1mEknZAVn_7GPC1gS6VL_3bqzUmkBV56m/view?usp=sharing)
+8. [Trabalho final - parte 4](https://drive.google.com/file/d/1m9NWdisFL3pLEyHB34sI0UuWa9dorVu0/view?usp=sharing)
 
 ## Materiais de apoio
 - [Esquemas de tradução](https://drive.google.com/file/d/1mEknZAVn_7GPC1gS6VL_3bqzUmkBV56m/view?usp=sharing)
